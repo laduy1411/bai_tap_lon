@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giỏ hàng Sợi Mộc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">Miễn phí vận chuyển cho đơn từ 499.000đ</div>
+
+  <header class="header">
+    <a href="index.html" class="logo">Sợi Mộc</a>
+    <nav class="nav">
+      <a href="index.html#danh-muc">Danh mục</a>
+      <a href="index.html#san-pham">Sản phẩm</a>
+      <a href="index.html#khuyen-mai">Khuyến mãi</a>
+      <a href="index.html#lien-he">Liên hệ</a>
+    </nav>
+    <a href="gio-hang.html" class="cart">Giỏ hàng (2)</a>
+  </header>
+
+  <main class="page">
+    <p class="breadcrumb"><a href="index.html">Trang chủ</a> / Giỏ hàng</p>
+
+    <div class="cart-title">
+      <h1>Giỏ hàng của bạn</h1>
+      <span>2 sản phẩm</span>
+    </div>
+
+    <div class="cart-layout">
+
+      <!-- Cột trái: danh sách sản phẩm -->
+      <section class="cart-list">
+
+        <div class="cart-head">
+          <span>Sản phẩm</span>
+          <span>Đơn giá</span>
+          <span>Số lượng</span>
+          <span>Thành tiền</span>
+        </div>
+
+        <!-- Sản phẩm 1 -->
+        <div class="cart-item">
+          <div class="item-info">
+            <img class="cart-img" src="image/ao-thun.jpg" alt="Áo thun cotton trơn">
+            <div>
+              <h3>Áo thun cotton trơn</h3>
+              <p class="item-meta">Size M · Màu xanh nhạt</p>
+              <a href="#" class="remove">Xóa</a>
+            </div>
+          </div>
+          <p class="item-price">199.000đ</p>
+          <input class="qty" type="number" value="1" min="1">
+          <p class="item-total">199.000đ</p>
+        </div>
+
+        <!-- Sản phẩm 2 -->
+        <div class="cart-item">
+          <div class="item-info">
+            <img class="cart-img" src="image/jeans.jpg" alt="Quần jeans">
+            <div>
+              <h3>Quần jeans ống suông</h3>
+              <p class="item-meta">Size L · Màu xanh đậm</p>
+              <a href="#" class="remove">Xóa</a>
+            </div>
+          </div>
+          <p class="item-price">459.000đ</p>
+          <input class="qty" type="number" value="1" min="1">
+          <p class="item-total">459.000đ</p>
+        </div>
+
+        <a href="index.html#san-pham" class="continue">← Tiếp tục mua sắm</a>
+      </section>
+
+      <!-- Cột phải: tóm tắt đơn hàng -->
+      <aside class="summary">
+        <h3>Tóm tắt đơn hàng</h3>
+
+        <div class="coupon">
+          <input type="text" placeholder="Nhập mã giảm giá">
+          <a href="#" class="btn-small">Áp dụng</a>
+        </div>
+
+        <div class="row"><span>Tạm tính</span><span>658.000đ</span></div>
+        <div class="row"><span>Vận chuyển</span><span>Miễn phí</span></div>
+        <div class="row total"><span>Tổng cộng</span><span>658.000đ</span></div>
+
+        <a href="#" class="btn checkout">Thanh toán</a>
+
+        <ul class="perks">
+          <li>Đổi trả trong 7 ngày</li>
+          <li>Giao hàng toàn quốc</li>
+          <li>Thanh toán khi nhận hàng</li>
+        </ul>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h4>Sợi Mộc</h4>
+      <p>Thời trang cơ bản, giá hợp lý.</p>
+    </div>
+    <div>
+      <h4>Hỗ trợ</h4>
+      <p>Đổi trả trong 7 ngày</p>
+      <p>Hướng dẫn chọn size</p>
+    </div>
+    <div>
+      <h4>Liên hệ</h4>
+      <p>Hotline: 0912 719 297</p>
+      <p>Email: duyav1411@gmail.com</p>
+    </div>
+  </footer>
+  <p class="copy">© 2026 Sợi Mộc. Bài tập lớn môn Frontend.</p>
+
+</body>
+</html>
